@@ -1,0 +1,1 @@
+In your local.settings.json, replace APPLICATIONINSIGHTS_CONNECTION_STRING with your AppInsights connection string, so logs are pushed to your Azure Instance
